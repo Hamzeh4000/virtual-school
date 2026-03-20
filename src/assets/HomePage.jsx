@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import MainPageComponent from './MainPageCompnent';
 import { Link } from 'react-router-dom';
 const HomePage = () => {
+  // jjjjjjj
     return ( 
 <div class="min-h-screen min-w-screen bg-[#FFF9AF] overflow-auto">
     <header>
