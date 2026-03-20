@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551.034 551.034">
+  <linearGradient id="a" x1="275.517" x2="275.517" y1="4.57" y2="549.72" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#f58529"/>
+    <stop offset=".3" stop-color="#dd2a7b"/>
+    <stop offset=".6" stop-color="#8134af"/>
+    <stop offset="1" stop-color="#515bd4"/>
+  </linearGradient>
+  <path fill="url(#a)" d="M386.9 0H164.1C73.5 0 0 73.5 0 164.1v222.8c0 90.6 73.5 164.1 164.1 164.1h222.8c90.6 0 164.1-73.5 164.1-164.1V164.1C551 73.5 477.5 0 386.9 0z"/>
+  <path fill="#fff" d="M275.5 134.4c-78 0-141.1 63.1-141.1 141.1s63.1 141.1 141.1 141.1 141.1-63.1 141.1-141.1S353.5 134.4 275.5 134.4zm0 232.7c-50.6 0-91.6-41-91.6-91.6s41-91.6 91.6-91.6 91.6 41 91.6 91.6-41 91.6-91.6 91.6z"/>
+  <circle cx="418.3" cy="134.9" r="30.2" fill="#fff"/>
+</svg>
