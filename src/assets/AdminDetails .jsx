@@ -2,11 +2,16 @@ import { PencilIcon } from '@heroicons/react/24/outline'
 import Admincomponent2 from './AdminComponent2'
 import { useLocation } from 'react-router-dom'
 import axios from 'axios';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 const AdminDetails = () => {
   const query = new URLSearchParams(useLocation().search)
   const grade_id = query.get("grade_id")
 
+  useEffect(()=>{
+
+GetStudents()
+GetTeachers()
+  },[])
 const [FirstclassStudent , SetFirstClassStudent] = useState(0)
 const [SecondclassStudent , SetSecondClassStudent] = useState(0)
 const [TotalTeacher , SetTotalTeacher] = useState(0)
@@ -56,7 +61,7 @@ SetSecondClassStudent(Second.length)
 })
 
 }
-  GetStudents()
+  // GetStudents()
 
 
 
@@ -82,7 +87,7 @@ SetTotalTeacher(total_teacher.length)
 });
   }
 
-GetTeachers()
+// GetTeachers()
 
 // const GetTeachers = ()=>{
 // const token="14|IfplYGdAK5p4xT76O6ooLqO17yarKYBODb6DyZRG"
@@ -131,8 +136,8 @@ SecondID=6
 <div className="flex flex-col md:flex-row min-w-screen  justify-evenly items-center min-h-screen pt gap-10 " >
  {/* <Admincomponent2 numberS="38" numberT="7" numberA="2" numberC="Class 4" id="4" />
    <Admincomponent2 numberS="28" numberT="7" numberA="2" numberC="Class 3" id="3"/> */}
-     <Admincomponent2 numberS={SecondclassStudent} numberT={TotalTeacher} numberA="2" numberC="Class 2"  id={SecondID} grade_id={grade_id}/>
-<Admincomponent2 numberS={FirstclassStudent} numberT={TotalTeacher} numberA="2" numberC="Class 1" id={First_id} grade_id={grade_id} />
+     <Admincomponent2 numberS={SecondclassStudent} numberT={TotalTeacher} numberA="0" numberC="Class 2"  id={SecondID} grade_id={grade_id}/>
+<Admincomponent2 numberS={FirstclassStudent} numberT={TotalTeacher} numberA="0" numberC="Class 1" id={First_id} grade_id={grade_id} />
  
     
       

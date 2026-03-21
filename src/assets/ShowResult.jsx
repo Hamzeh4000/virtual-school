@@ -1,9 +1,5 @@
-const ShowResult =() =>{
-
-
- function openFile() {
+const ShowResult =() =>{ function openFile() {
     const file = localStorage.getItem("examResult")
-
     if (!file) {
       alert("No result found")
       return
@@ -31,7 +27,7 @@ const ShowResult =() =>{
         onClick={openFile}
         className="bg-green-600 text-white px-4 py-2 rounded"
       >
-        View Result
+        View Result of Exam
       </button>
     </div>
   )

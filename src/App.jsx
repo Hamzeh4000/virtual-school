@@ -29,7 +29,7 @@ import Admission from './assets/Admission'
 import AddAdmin from './assets/Admin/AddAdmin'
 import StudentForTeacher from './assets/TeacherPages/StudentForTeacher'
 import FirstStudent from './assets/Firststudent'
-import SecondStudent from './assets/Secondstudent.jsx'
+
 import SetResult from './assets/SetResult.jsx'
 import Token from './assets/token.jsx'
 import ShowResult from './assets/ShowResult.jsx'
@@ -159,59 +159,3 @@ const [EditingProgramme , SetEdittingProgramme] = useState(null)
 }
 
 export default App
-// Damascus suburb
-//phone numbe
-//Days of absence
-//Days of justified absence
-//Days of unjustified absence
-
-
-
-
-
-{/* //<AboutUs/> */}
-
-
-{/* 
-
-
-
-
-
-
-//<Contact/>
-
-
-
-
-//<AddStudent/> */}
-
-{/* <Students/> */}
-{/* 
-<MainPageComponent/> */}
-
-
-  // {/* //<FirstPage/>
-
-
-
-
-
-
-//Please enter your complaint
-//Complaints box
-
-
-
-
-
-
-{/* 
- <HomePage/> */}
-{/* <Routes>
- <Route path="/" element={<HomePage/> } />
-<Route path="/Student" element = {<Students/>}/>
-<Route path="/Admin" element={<Admin/>}/>
-<Route path="/AdminDetailes"  element={<AdminDetails/>}/>
-<Route path="/AboutUS" element={<AboutUs/>}/>
-  </Routes> */}

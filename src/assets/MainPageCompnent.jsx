@@ -1,6 +1,7 @@
 
 const MainPageComponent = ({title , iconid , color ,hoverColor, text}) => {
-  
+  console.log("the color is" , color)
+  console.log("the hover color is " , hoverColor)
   const classes = `
     group w-[200px] h-[400px] text-center p-6 rounded-xl
     ${color}
@@ -29,4 +30,3 @@ const MainPageComponent = ({title , iconid , color ,hoverColor, text}) => {
 }
   
 export default MainPageComponent;
-

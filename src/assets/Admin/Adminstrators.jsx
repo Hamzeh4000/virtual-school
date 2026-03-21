@@ -5,7 +5,6 @@ import AdminComponent33 from './Admincomponent33';
 
 const Adminstrators = () => {
     
-    //{role === "admin" && (
     const role = localStorage.getItem("role")
     const {AdminList ,SetAdminList,ShowAdminAdd , SetShowAdminAdd,EditAdminMode , SetEditAdminMode } = useContext(AdminCotext)
 
@@ -33,7 +32,6 @@ SetShowAdminAdd(true)
     return ( <>
     
         <div className="min-h-screen min-w-screen bg-white" onClick={()=>{
-        // handelDivclick()
     }}>
 
  {role === "admin" && (       <div className="min-w-screen h-20 bg-white flex justify-between">
@@ -60,8 +58,7 @@ SetShowAdminAdd(true)
                   <th className="border border-gray-300 px-4 py-2">Father Name</th>
                   <th className="border border-gray-300 px-4 py-2">Address</th>
                   <th className="border border-gray-300 px-4 py-2">Phone Number</th>
-                  {/* <th className="border border-gray-300 px-4 py-2"></th>
-                  <th className="border border-gray-300 px-4 py-2"></th> */}
+                  
                   <th className="border border-gray-300 px-4 py-2">Class</th>
                   <th className="border border-gray-300 px-4 py-2">Birthday</th>
                   <th className="border border-gray-300 px-4 py-2">Gender</th>
