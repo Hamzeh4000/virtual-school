@@ -233,25 +233,117 @@ className="bg-red-400 w-[40%] text-[20px] font-medium  rounded-xl hover:bg-red-6
 export default AddProgramme;
 
 
-// Monday: الاثنين 
-// Tuesday: الثلاثاء 
-// Wednesday: الأربعاء 
-// Thursday: الخميس 
-// Friday: الجمعة 
-// Saturday: السبت 
-// Sunday: الأحد 
 
+// import { useState, useEffect, useContext } from "react";
+// import { ProgrammeContext } from "../Context/ProgrammeContext";
+// import { v4 as uuidv4 } from "uuid";
 
-// الرياضيات: Math أو Mathematics
-// العلوم: Science
-// التاريخ: History
-// اللغة الإنجليزية: English
-// الدراسات الاجتماعية: Social Studies 
-// مواد أخرى شائعة
-// الجغرافيا: Geography
-// الفن: Art
-// الموسيقى: Music
-// الأحياء: Biology
-// الفيزياء: Physics
-// الكيمياء: Chemistry
-// الأدب: Literature
+// const AddProgramme = ({ classId }) => {
+//   const {
+//     ProgrammeList,
+//     SetProgrammeList,
+//     ShowProgrammeAdd,
+//     SetShowProgrammeAdd,
+//     EditProgrammeMode,
+//     SetEditProgrammeMode,
+//     EditingProgramme,
+//     SetEdittingProgramme
+//   } = useContext(ProgrammeContext);
+
+//   const [form, setForm] = useState(getEmptyForm());
+
+//   function getEmptyForm() {
+//     return {
+//       id: uuidv4(),
+//       Day: "",
+//       Firstlesson: "",
+//       Secondlesson: "",
+//       Thirdlesson: "",
+//       Fourthlesson: "",
+//       Fifthlesson: "",
+//       Sixthlesson: "",
+//     };
+//   }
+
+//   useEffect(() => {
+//     if (ShowProgrammeAdd) {
+//       if (EditProgrammeMode && EditingProgramme) {
+//         setForm(EditingProgramme);
+//       } else {
+//         setForm(getEmptyForm());
+//       }
+//     }
+//   }, [ShowProgrammeAdd, EditProgrammeMode, EditingProgramme]);
+
+//   const saveToStorage = (list) => {
+//     const data = JSON.parse(localStorage.getItem("Programmes")) || {};
+//     data[classId] = list;
+//     localStorage.setItem("Programmes", JSON.stringify(data));
+//   };
+
+//   const handleSubmit = (e) => {
+//     e.preventDefault();
+
+//     if (EditProgrammeMode) {
+//       const updated = ProgrammeList.map((p) =>
+//         p.id === form.id ? form : p
+//       );
+
+//       SetProgrammeList(updated);
+//       saveToStorage(updated);
+
+//       SetEditProgrammeMode(false);
+//       SetEdittingProgramme(null);
+//     } else {
+//       const newList = [...ProgrammeList, form];
+//       SetProgrammeList(newList);
+//       saveToStorage(newList);
+//     }
+
+//     SetShowProgrammeAdd(false);
+//   };
+
+//   if (!ShowProgrammeAdd) return null;
+
+//   return (
+//     <div className="fixed inset-0 bg-black/50 flex justify-center items-center z-50">
+//       <div className="bg-white p-6 rounded-xl w-[500px]">
+
+//         <h2 className="text-xl mb-4 text-center">Set Programme</h2>
+
+//         <form className="flex flex-col gap-2">
+//           {Object.keys(form).map((key) =>
+//             key !== "id" ? (
+//               <input
+//                 key={key}
+//                 placeholder={key}
+//                 value={form[key]}
+//                 onChange={(e) =>
+//                   setForm({ ...form, [key]: e.target.value })
+//                 }
+//                 className="border p-2 rounded"
+//               />
+//             ) : null
+//           )}
+
+//           <button
+//             onClick={handleSubmit}
+//             className="bg-green-500 text-white py-2 rounded hover:scale-105"
+//           >
+//             {EditProgrammeMode ? "Edit" : "Add"}
+//           </button>
+
+//           <button
+//             type="button"
+//             onClick={() => SetShowProgrammeAdd(false)}
+//             className="bg-red-400 py-2 rounded"
+//           >
+//             Close
+//           </button>
+//         </form>
+//       </div>
+//     </div>
+//   );
+// };
+
+// export default AddProgramme;
